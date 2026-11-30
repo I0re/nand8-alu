@@ -1,0 +1,9 @@
+# Logisim Evolution
+*.circ.bak
+*.circ.autosave
+*.circ~
+*_backup.circ
+
+# OS
+.DS_Store
+Thumbs.db
